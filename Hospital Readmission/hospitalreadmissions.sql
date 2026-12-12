@@ -232,7 +232,7 @@ LEFT JOIN dbo.dim_discharge        d ON d.discharge_disposition_id = c.discharge
  
 
 ----------EXPLORATORY ANALYSIS----------
--- Headline. Expected: 69,973 patients, 6,277 readmitted, 8.97%
+
 SELECT COUNT(*) AS patients,
        SUM(is_readmitted_30) AS readmitted_30,
        CAST(100.0 * SUM(is_readmitted_30) / COUNT(*) AS DECIMAL(5,2)) AS rate_pct
@@ -270,7 +270,7 @@ ORDER BY age_midpoint, med_rank;
 
 
 -- NTILE: quartiles by prior inpatient visits.
--- Most patients have 0 visits, so quartiles 2-4 are largely ties.
+
 WITH q AS (
     SELECT is_readmitted_30,
            NTILE(4) OVER (ORDER BY number_inpatient DESC, encounter_id) AS risk_quartile
