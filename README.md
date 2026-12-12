@@ -1,7 +1,7 @@
 ***Hospital Readmission Risk Analysis***
 
 **Business problem**
-Unplanned readmissions within 30 days are costly, and U.S. hospitals can be penalised for high readmission rates in certain conditions. This project uses 10 years of diabetic patient encounters from 130 U.S. hospitals to find which patients and care patterns are linked to higher readmission, so care teams can focus follow-up.
+Unplanned readmissions within 30 days are costly and U.S. hospitals can be penalised for high readmission rates in certain conditions. This project uses 10 years of diabetic patient encounters from 130 U.S. hospitals to find which patients and care patterns are linked to higher readmission, so care teams can focus follow-up.
 
 
 
@@ -34,5 +34,5 @@ These are associations, not proof of cause.
 **Recommendations**
 - Flag patients with 2+ prior admissions for follow-up. They are 3.4% of patients and 8.2% of readmissions, so this is a starting list and will not catch most    cases.
 - Review handovers to rehab, inpatient and nursing facilities.
-- Look at why A1C testing is uncommon, and test whether more testing improves outcomes.
+- Look at why A1C testing is uncommon and test whether more testing improves outcomes.
 
