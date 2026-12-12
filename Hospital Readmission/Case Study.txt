@@ -13,4 +13,5 @@ Business problem: Unplanned readmissions within 30 days are costly and U.S. hosp
 - Age influence
 - Emergency situations
 
-Tools: SQLServer, Power BI, DAX, GIT
+Tools: SQLServer, Power BI
+
