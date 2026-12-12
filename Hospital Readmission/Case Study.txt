@@ -1,0 +1,16 @@
+THE CASE STUDY: Hospital Readmission Risk Analysis
+
+
+
+Hospital: 130 U.S. hospitals from 1999-2008
+
+Situation: Hospitals face financial penalties when patients are readmitted within 30 days of leaving the hospital.
+
+Business problem: Unplanned readmissions within 30 days are costly and U.S. hospitals can be penalised for high readmission rates in certain conditions. This project uses 10 years of 		          diabetic patient encounters from 130 U.S. hospitals to find which patients and care patterns are linked to higher readmission, so care teams can focus follow-up.
+
+ What I Built?
+- Readmission analysis
+- Age influence
+- Emergency situations
+
+Tools: SQLServer, Power BI, DAX, GIT
